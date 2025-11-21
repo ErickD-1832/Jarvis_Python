@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jarvis Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 JARVIS</h1>
+
+    <div id="chat"></div>
+
+    <div class="input-area">
+        <input id="mensaje" type="text" placeholder="Escribe algo...">
+        <button onclick="enviar()">Enviar</button>
+    </div>
+</div>
+
+<script>
+function enviar() {
+    let msg = document.getElementById("mensaje").value;
+    if (msg.trim() === "") return;
+
+    // Mostrar mensaje del usuario
+    document.getElementById("chat").innerHTML += `
+        <div class="msg user">${msg}</div>
+    `;
+
+    // Enviar al backend
+    fetch("/send", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({mensaje: msg})
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("chat").innerHTML += `
+            <div class="msg bot">${data.respuesta}</div>
+        `;
+    });
+
+    document.getElementById("mensaje").value = "";
+}
+</script>
+
+</body>
+</html>

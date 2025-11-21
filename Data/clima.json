@@ -1,0 +1,102 @@
+﻿[
+    {
+      "pregunta": "clima en santo domingo",
+      "respuesta": "Hoy en Santo Domingo hace 30°C con cielos parcialmente nublados. La humedad es del 65% y los vientos soplan del este a 15 km/h. Es un día perfecto para disfrutar de la brisa caribeña. La sensación térmica es de 32°C. Para esta noche, se espera que la temperatura baje a 24°C con nubosidad dispersa."
+    },
+    {
+      "pregunta": "clima en santiago",
+      "respuesta": "Hoy en Santiago de los Caballeros hay 28°C con probabilidad de lluvia del 40% en horas de la tarde. La humedad relativa es del 75% y hay vientos suaves del noreste. Se recomienda llevar paraguas si sales en la tarde. La temperatura mínima para hoy será de 22°C durante la madrugada."
+    },
+    {
+      "pregunta": "temperatura actual",
+      "respuesta": "En tu ubicación aproximada, la temperatura actual ronda los 29°C con condiciones generalmente agradables. La humedad está en 68% y la presión atmosférica es estable. La sensación térmica es similar a la temperatura real. Si planeas salir, el clima es favorable para actividades al aire libre."
+    },
+    {
+      "pregunta": "llovera mañana",
+      "respuesta": "Para mañana se esperan lluvias ligeras en la tarde con una probabilidad del 60%. Las precipitaciones comenzarían alrededor de las 2:00 PM y se extenderían hasta el anochecer. La cantidad estimada de lluvia es de 5-10 mm. Te recomiendo llevar paraguas y planificar actividades indoor para la tarde."
+    },
+    {
+      "pregunta": "clima en madrid",
+      "respuesta": "En Madrid hoy hay 22°C y cielos despejados con vientos ligeros del noroeste a 10 km/h. La humedad es del 45%, bastante agradable para la temporada. La visibilidad es excelente (10 km) y la presión atmosférica se mantiene estable. Una jornada perfecta para caminar por el Retiro o disfrutar de una terraza."
+    },
+    {
+      "pregunta": "clima en nueva york",
+      "respuesta": "En Nueva York hoy hay 18°C con viento frío del norte que hace que la sensación térmica sea de 15°C. Hay nubosidad variable (40% de cobertura nubosa) y una humedad del 55%. Se recomienda usar una chaqueta ligera si sales. La temperatura mínima durante la noche descenderá hasta los 12°C."
+    },
+    {
+      "pregunta": "clima en tokio",
+      "respuesta": "En Tokio hoy hay 25°C y humedad alta del 80%, típica de la región. Hay neblina matutina que se disipará hacia el mediodía, dejando cielos parcialmente nublados. La presión es de 1012 hPa y los vientos son suaves del sureste. La sensación de bochorno es notable, característica del clima japonés en esta época."
+    },
+    {
+      "pregunta": "hace calor",
+      "respuesta": "Sí, efectivamente hoy la temperatura está por encima de 30°C, específicamente 32°C con una sensación térmica de 34°C debido a la humedad. El índice UV es alto (8), por lo que se recomienda protección solar, hidratación constante y evitar exposición directa al sol entre 10:00 AM y 4:00 PM. Es un día ideal para la playa o la piscina."
+    },
+    {
+      "pregunta": "hace frio",
+      "respuesta": "Sí, la temperatura actual es de 12°C, considerablemente menor a 15°C, con una sensación térmica de 9°C debido al viento. La humedad es del 60% y hay nubosidad abundante (90%). Te recomiendo abrigarte bien con varias capas, usar bufanda y guantes si vas a estar exterior prolongadamente. La noche será aún más fría, llegando a 8°C."
+    },
+    {
+      "pregunta": "estara soleado",
+      "respuesta": "Sí, se esperan cielos despejados y sol durante todo el día. La cobertura nubosa será menor al 10% con máxima radiación solar. La temperatura alcanzará 28°C con UV index de 9 (muy alto), por lo que es crucial usar protector solar, gafas de sol y sombrero. Es un día perfecto para actividades al aire libre, playa o deportes."
+    },
+    {
+      "pregunta": "pronostico para la semana",
+      "respuesta": "El pronóstico para la semana muestra condiciones variables: Lunes y Martes soleados con máximas de 30°C, Miércoles con aumento de nubosidad y 30% de probabilidad de lluvias dispersas, Jueves y Viernes más frescos con 25°C y cielos parcialmente nublados. El fin de semana se espera estabilidad con temperaturas alrededor de 27°C. Ideal para planificar actividades variadas."
+    },
+    {
+      "pregunta": "indice uv hoy",
+      "respuesta": "El índice UV para hoy es 8, clasificado como 'Muy Alto'. Esto significa que la exposición al sol sin protección puede causar daños en la piel en menos de 15 minutos. Se recomienda usar protector solar FPS 30+, ropa que cubra, gafas de sol y sombrero de ala ancha. Evita el sol directo entre las 10:00 AM y 4:00 PM cuando la radiación es más intensa."
+    },
+    {
+      "pregunta": "calidad del aire",
+      "respuesta": "La calidad del aire actual es 'Moderada' (ICA: 65). Personas sensibles (con problemas respiratorios o cardíacos, niños y adultos mayores) deben considerar limitar esfuerzos prolongados al aire libre. Los principales contaminantes son partículas finas (PM2.5) y ozono a nivel del suelo. Se recomienda ventilar espacios interiores durante las horas de menor contaminación (mañana temprano)."
+    },
+    {
+      "pregunta": "viento hoy",
+      "respuesta": "Hoy los vientos son moderados, soplando del este-noreste a 18 km/h con ráfagas ocasionales de hasta 25 km/h. La presión barométrica es de 1015 hPa y estable. Estas condiciones son ideales para actividades como vuelo de cometas o navegación a vela. En áreas expuestas, el viento puede hacer que la temperatura se sienta 3°C más fría que la real."
+    },
+    {
+      "pregunta": "humedad actual",
+      "respuesta": "La humedad relativa actual es del 70%, lo que se considera moderadamente húmedo. El punto de rocío está en 22°C, lo que significa que la sensación térmica es más cálida que la temperatura real. En interiores, un deshumidificador podría hacer el ambiente más confortable. Para personas con condiciones respiratorias, estos niveles pueden resultar algo incómodos."
+    },
+    {
+      "pregunta": "mejor momento para salir hoy",
+      "respuesta": "El mejor momento para salir hoy es entre las 9:00 AM y 11:00 AM cuando la temperatura es agradable (24°C), el índice UV aún no alcanza su máximo y la calidad del aire es mejor. También al final de la tarde, después de las 5:00 PM, cuando el sol es menos intenso pero aún hay luz diurna. Evita las horas pico de 12:00 PM a 3:00 PM por alta radiación UV."
+    },
+    {
+      "pregunta": "clima en playa",
+      "respuesta": "Para las playas de la zona: temperatura del agua 27°C, oleaje moderado con olas de 0.5-1 metro, vientos onshore (hacia la costa) a 12 km/h. Condiciones ideales para nadar con bajo riesgo de corrientes. El índice UV es extremadamente alto (10+), por lo que se recomienda sombra y protección solar cada 2 horas. Marea baja a las 10:30 AM, alta a las 4:45 PM."
+    },
+    {
+      "pregunta": "alerta meteorologica",
+      "respuesta": "Actualmente no hay alertas meteorológicas activas en tu área. Sin embargo, se monitoriza un sistema tropical en desarrollo a 500 km al este que podría afectar la región en 4-5 días. Te mantendré informado si cambian las condiciones. Para emergencias inmediatas, recomiendo seguir los canales oficiales de protección civil y tener un kit básico preparado."
+    },
+    {
+      "pregunta": "clima en bogota",
+      "respuesta": "En Bogotá hoy hay 16°C con cielos nublados y lloviznas ligeras intermitentes. La humedad es del 85% típica de la sabana bogotana. La temperatura mínima será de 9°C durante la madrugada. Se recomienda llevar paraguas y abrigo apropiado para el clima frío y húmedo. La sensación térmica es de 14°C debido a la combinación de humedad y viento."
+    },
+    {
+      "pregunta": "clima en paris",
+      "respuesta": "En París hoy hay 14°C con lluvia ligera constante y cielos completamente nublados. Los vientos son del oeste a 20 km/h, haciendo que la sensación térmica sea de 11°C. La humedad es del 90% y la visibilidad reducida a 5 km. Típico clima otoñal parisino. Impermeable y calzado adecuado son esenciales para hoy. Mejor planificar actividades indoor o visitar museos."
+    },
+    {
+      "pregunta": "clima en buenos aires",
+      "respuesta": "En Buenos Aires hoy hay 22°C con cielos mayormente despejados y vientos leves del noreste a 8 km/h. La humedad es del 65% y la presión de 1018 hPa. Una jornada primaveral perfecta para caminar por Puerto Madero o visitar los parques. La temperatura máxima alcanzará 25°C durante la tarde. Noche agradable con 18°C mínima."
+    },
+    {
+      "pregunta": "clima en miami",
+      "respuesta": "En Miami hoy hay 31°C con sensación térmica de 35°C debido a la humedad del 75%. Hay sol con nubes dispersas (30% de cobertura) y posibilidad de chaparrones aislados en la tarde (30%). La brisa marina del este a 12 km/h ofrece algo de alivio. Temperatura del agua: 29°C. Típico día tropical perfecto para playa pero con posibilidad de lluvia breve."
+    },
+    {
+      "pregunta": "clima en los angeles",
+      "respuesta": "En Los Ángeles hoy hay 26°C con cielos despejados y famoso smog moderado. La humedad es del 40% y vientos suaves del oeste a 10 km/h. La calidad del aire es regular (ICA: 78) debido a ozono a nivel del suelo. Temperatura máxima de 28°C en horas de la tarde. Noche fresca con 16°C. Típico clima mediterráneo californiano con buena visibilidad de las montañas."
+    },
+    {
+      "pregunta": "clima en londres",
+      "respuesta": "En Londres hoy hay 13°C con lluvia ligera constante y cielos nublados al 90%. Los vientos son del suroeste a 15 km/h con ráfagas de 25 km/h. La humedad es del 88% y la sensación térmica de 10°C. Tiempo típicamente británico que requiere paraguas y abrigo impermeable. La visibilidad es reducida (4 km). Mejor día para disfrutar de museos o pubs acogedores."
+    },
+    {
+      "pregunta": "clima en dubai",
+      "respuesta": "En Dubai hoy hay 38°C con sensación térmica de 40°C debido a la baja humedad del 25%. Cielos completamente despejados sin nubes y visibilidad excelente (20+ km). Vientos ligeros del norte a 8 km/h. El índice UV es extremo (11+) por lo que se recomienda máxima protección solar y limitar tiempo exterior. Noche cálida con 29°C mínima. Típico clima desértico con grandes variaciones térmicas día/noche."
+    }
+  ]

@@ -1,0 +1,123 @@
+ [
+      {
+        "pregunta": "Que es la ingenieria robotica",
+        "respuesta": "Es una rama de la ingeniería que combina mecánica, electrónica, informática y control para diseñar, construir y programar robots."
+      },
+      {
+        "pregunta": "Que disciplinas forman parte de la ingenieria robotica",
+        "respuesta": "La mecánica, la electrónica, la informática, la inteligencia artificial y el control automático son disciplinas fundamentales."
+      },
+      {
+        "pregunta": "Como se crea un proyecto de robotica",
+        "respuesta": "Se comienza con una idea, luego se diseña un prototipo, se seleccionan los sensores y actuadores necesarios, se programa un microcontrolador y se prueba el funcionamiento antes de escalarlo."
+      },
+      {
+        "pregunta": "Que es un prototipo robotico",
+        "respuesta": "Es una versión inicial de un robot que sirve para validar una idea y probar su funcionamiento antes de producirlo en masa."
+      },
+      {
+        "pregunta": "Que son los sensores en un robot",
+        "respuesta": "Son dispositivos que permiten al robot percibir el entorno, como sensores de ultrasonido, cámaras, infrarrojos, acelerómetros y giroscopios."
+      },
+      {
+        "pregunta": "Que son los actuadores en un robot",
+        "respuesta": "Son los elementos que permiten al robot ejecutar acciones físicas, como motores, servomotores, brazos robóticos o ruedas."
+      },
+      {
+        "pregunta": "Que papel juega la inteligencia artificial en la robotica",
+        "respuesta": "La inteligencia artificial permite a los robots aprender de la experiencia, adaptarse a nuevas situaciones y tomar decisiones de manera autónoma."
+      },
+      {
+        "pregunta": "Que son las redes neuronales en la robotica",
+        "respuesta": "Son modelos inspirados en el cerebro humano que permiten a los robots reconocer patrones, procesar imágenes, identificar objetos y mejorar su desempeño con el tiempo."
+      },
+      {
+        "pregunta": "Que es el aprendizaje automatico en robots",
+        "respuesta": "Es una rama de la inteligencia artificial que permite a los robots mejorar su rendimiento a través de la experiencia y los datos, sin ser programados explícitamente para cada tarea."
+      },
+      {
+        "pregunta": "Que es la vision por computadora en robotica",
+        "respuesta": "Es la capacidad de un robot para interpretar imágenes y videos del entorno usando cámaras y algoritmos de inteligencia artificial."
+      },
+      {
+        "pregunta": "Que son los robots colaborativos o cobots",
+        "respuesta": "Son robots diseñados para trabajar junto a los humanos en entornos compartidos de manera segura y eficiente."
+      },
+      {
+        "pregunta": "Que son los drones en la robotica",
+        "respuesta": "Son vehículos aéreos no tripulados que pueden usarse en fotografía, vigilancia, agricultura, logística y exploración."
+      },
+      {
+        "pregunta": "Que son los robots autonomos",
+        "respuesta": "Son robots capaces de tomar decisiones y ejecutar tareas sin intervención humana constante gracias a algoritmos de inteligencia artificial y sensores."
+      },
+      {
+        "pregunta": "Que es la simulacion en robotica",
+        "respuesta": "Es el uso de entornos virtuales para probar y optimizar el diseño y el software de un robot antes de construirlo físicamente."
+      },
+      {
+        "pregunta": "Que lenguaje de programacion se usa en robotica",
+        "respuesta": "Los más comunes son Python, C++, Java y MATLAB, ya que ofrecen librerías y frameworks especializados en control, visión artificial y aprendizaje automático."
+      },
+      {
+        "pregunta": "Que es la robotica industrial",
+        "respuesta": "Es la rama de la robótica que se encarga de diseñar y utilizar robots en fábricas y líneas de producción."
+      },
+      {
+        "pregunta": "Que son los exoesqueletos roboticos",
+        "respuesta": "Son dispositivos robóticos que se usan como trajes externos para aumentar la fuerza y movilidad de las personas, aplicados en medicina y rehabilitación."
+      },
+      {
+        "pregunta": "Que es un sistema embebido en robotica",
+        "respuesta": "Es un pequeño sistema de hardware y software integrado que controla funciones específicas en un robot, como Arduino, Raspberry Pi o microcontroladores."
+      },
+      {
+        "pregunta": "Que papel tienen las redes neuronales en la vision robotica",
+        "respuesta": "Las redes neuronales permiten a los robots identificar objetos, rostros, señales de tráfico o incluso detectar emociones en personas."
+      },
+      {
+        "pregunta": "Cual es el futuro de la robotica",
+        "respuesta": "El futuro apunta a robots más inteligentes, autónomos y colaborativos que podrán integrarse en la vida diaria, la medicina, el transporte y la exploración espacial."
+      },
+      {
+        "pregunta": "Que es ROS Robot Operating System",
+        "respuesta": "Es un framework de código abierto que proporciona servicios para crear aplicaciones robóticas, incluyendo herramientas, librerías y convenciones."
+      },
+      {
+        "pregunta": "Que son los robots humanoides",
+        "respuesta": "Son robots diseñados para imitar la forma y movimientos del cuerpo humano, con cabeza, torso, brazos y piernas."
+      },
+      {
+        "pregunta": "Que aplicaciones tiene la robotica en medicina",
+        "respuesta": "Se utiliza en cirugía de precisión, rehabilitación, diagnóstico, telemedicina y asistencia a personas con discapacidad."
+      },
+      {
+        "pregunta": "Que es la cinematica en robotica",
+        "respuesta": "Es el estudio del movimiento de los robots sin considerar las fuerzas que lo causan, fundamental para el control de posicionamiento."
+      },
+      {
+        "pregunta": "Que son los robots moviles",
+        "respuesta": "Son robots capaces de desplazarse en su entorno usando ruedas, patas, orugas u otros mecanismos de locomoción."
+      },
+      {
+        "pregunta": "Que es la planificacion de rutas en robotica",
+        "respuesta": "Es el proceso mediante el cual un robot determina la trayectoria óptima para moverse de un punto a otro evitando obstáculos."
+      },
+      {
+        "pregunta": "Que son los robots de servicio",
+        "respuesta": "Son robots diseñados para realizar tareas útiles para los humanos fuera de entornos industriales, como limpieza, entrega o asistencia."
+      },
+      {
+        "pregunta": "Que es la teleoperacion en robotica",
+        "respuesta": "Es el control remoto de robots, donde un operador humano dirige las acciones del robot a distancia."
+      },
+      {
+        "pregunta": "Que papel juegan los microcontroladores en robotica",
+        "respuesta": "Son el cerebro del robot, procesando información de sensores y controlando actuadores para ejecutar las tareas programadas."
+      },
+      {
+        "pregunta": "Que es la robotica educativa",
+        "respuesta": "Es el uso de robots y kits de robótica para enseñar conceptos de STEM (ciencia, tecnología, ingeniería y matemáticas) de manera práctica."
+      }
+    ]
+  

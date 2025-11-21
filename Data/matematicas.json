@@ -1,0 +1,114 @@
+﻿[
+    {
+      "pregunta": "suma 5+3",
+      "respuesta": "El resultado de 5 + 3 es 8. \n\nEcuación: 5 + 3 = 8 \n\nEsta es una operación aritmética básica de suma donde combinamos dos números para obtener un total."
+    },
+    {
+      "pregunta": "resta 10-4",
+      "respuesta": "El resultado de 10 - 4 es 6. \n\nEcuación: 10 - 4 = 6 \n\nLa resta representa la diferencia entre dos cantidades o lo que queda después de quitar una parte."
+    },
+    {
+      "pregunta": "multiplica 6*7",
+      "respuesta": "El resultado de 6 × 7 es 42. \n\nEcuación: 6 × 7 = 42 \n\nLa multiplicación es una suma repetida: 6 + 6 + 6 + 6 + 6 + 6 + 6 = 42"
+    },
+    {
+      "pregunta": "divide 20/5",
+      "respuesta": "El resultado de 20 ÷ 5 es 4. \n\nEcuación: 20 ÷ 5 = 4 \n\nLa división representa cuántas veces cabe un número en otro: 5 cabe 4 veces en 20."
+    },
+    {
+      "pregunta": "potencia 2^3",
+      "respuesta": "El resultado de 2 elevado a la 3 es 8. \n\nEcuación: 2³ = 2 × 2 × 2 = 8 \n\nLa potenciación es una multiplicación repetida del mismo número."
+    },
+    {
+      "pregunta": "raiz cuadrada de 16",
+      "respuesta": "La raíz cuadrada de 16 es 4. \n\nEcuación: √16 = 4 \n\nPorque 4² = 4 × 4 = 16. La raíz cuadrada es la operación inversa de elevar al cuadrado."
+    },
+    {
+      "pregunta": "que es pi",
+      "respuesta": "El número Pi (π) es aproximadamente 3.1416, pero es un número irracional con infinitos decimales. \n\nπ ≈ 3.141592653589793... \n\nPi representa la relación entre la circunferencia de un círculo y su diámetro: π = C/d"
+    },
+    {
+      "pregunta": "ecuacion lineal",
+      "respuesta": "Una ecuación lineal tiene la forma general: y = mx + b \n\nDonde:\n- m es la pendiente (inclinación de la recta)\n- b es el intercepto en el eje y\n- x es la variable independiente\n- y es la variable dependiente\n\nEjemplo: y = 2x + 3 es una recta con pendiente 2 que corta el eje y en 3."
+    },
+    {
+      "pregunta": "area de un circulo",
+      "respuesta": "El área de un círculo se calcula con la fórmula: A = π × r² \n\nDonde:\n- A es el área\n- π es aproximadamente 3.1416\n- r es el radio del círculo\n\nEjemplo: Para un círculo con radio 5 cm: A = π × 5² = π × 25 ≈ 78.54 cm²"
+    },
+    {
+      "pregunta": "perimetro de un cuadrado",
+      "respuesta": "El perímetro de un cuadrado se calcula con la fórmula: P = 4 × L \n\nDonde:\n- P es el perímetro\n- L es la longitud de un lado\n\nEjemplo: Para un cuadrado con lado 6 cm: P = 4 × 6 = 24 cm"
+    },
+    {
+      "pregunta": "resuelve 2x + 5 = 15",
+      "respuesta": "Resolviendo la ecuación: 2x + 5 = 15 \n\nPasos:\n1. 2x + 5 = 15\n2. 2x = 15 - 5\n3. 2x = 10\n4. x = 10 ÷ 2\n5. x = 5\n\nSolución: x = 5 \n\nComprobación: 2(5) + 5 = 10 + 5 = 15 ✓"
+    },
+    {
+      "pregunta": "teorema de pitagoras",
+      "respuesta": "El Teorema de Pitágoras establece: a² + b² = c² \n\nDonde:\n- a y b son los catetos (lados menores)\n- c es la hipotenusa (lado mayor)\n\nSolo aplica para triángulos rectángulos. \n\nEjemplo: Si a=3 y b=4, entonces c² = 3² + 4² = 9 + 16 = 25, luego c = √25 = 5"
+    },
+    {
+      "pregunta": "area de un triangulo",
+      "respuesta": "El área de un triángulo se calcula con: A = (b × h) ÷ 2 \n\nDonde:\n- A es el área\n- b es la base\n- h es la altura perpendicular\n\nEjemplo: Triángulo con base 8 cm y altura 5 cm: A = (8 × 5) ÷ 2 = 40 ÷ 2 = 20 cm²"
+    },
+    {
+      "pregunta": "volumen de un cubo",
+      "respuesta": "El volumen de un cubo se calcula con: V = L³ \n\nDonde:\n- V es el volumen\n- L es la longitud de una arista\n\nEjemplo: Cubo con arista 4 cm: V = 4³ = 4 × 4 × 4 = 64 cm³"
+    },
+    {
+      "pregunta": "que es un numero primo",
+      "respuesta": "Un número primo es un número natural mayor que 1 que solo es divisible por 1 y por sí mismo. \n\nEjemplos: 2, 3, 5, 7, 11, 13, 17, 19, 23... \n\nEl 2 es el único número primo par. \n\nEcuación: Un número p es primo si sus únicos divisores son 1 y p."
+    },
+    {
+      "pregunta": "fracciones equivalentes",
+      "respuesta": "Las fracciones equivalentes representan la misma cantidad. \n\nPara encontrar fracciones equivalentes, multiplica o divide numerador y denominador por el mismo número. \n\nEjemplo: 1/2 = 2/4 = 3/6 = 4/8 \n\nEcuación: a/b = (a×c)/(b×c) para cualquier c ≠ 0"
+    },
+    {
+      "pregunta": "porcentaje 20% de 150",
+      "respuesta": "El 20% de 150 es 30. \n\nCálculo: 20% × 150 = (20/100) × 150 = 0.20 × 150 = 30 \n\nFórmula general: P% de N = (P/100) × N \n\nTambién puedes calcular: 10% de 150 = 15, entonces 20% = 15 × 2 = 30"
+    },
+    {
+      "pregunta": "ecuacion cuadratica",
+      "respuesta": "Una ecuación cuadrática tiene la forma: ax² + bx + c = 0 \n\nSe resuelve con la fórmula cuadrática: \nx = [-b ± √(b² - 4ac)] ÷ (2a) \n\nEjemplo: Resolver x² - 5x + 6 = 0 \na=1, b=-5, c=6 \nΔ = (-5)² - 4(1)(6) = 25 - 24 = 1 \nx = [5 ± √1] ÷ 2 = [5 ± 1] ÷ 2 \nx₁ = 3, x₂ = 2"
+    },
+    {
+      "pregunta": "logaritmo base 10 de 100",
+      "respuesta": "El logaritmo base 10 de 100 es 2. \n\nEcuación: log₁₀(100) = 2 \n\nPorque 10² = 10 × 10 = 100 \n\nDefinición: logₐ(b) = c significa que aᶜ = b \n\nLos logaritmos son la operación inversa de la potenciación."
+    },
+    {
+      "pregunta": "seno de 30 grados",
+      "respuesta": "El seno de 30° es 0.5 \n\nEcuación: sin(30°) = 1/2 = 0.5 \n\nEn un triángulo rectángulo, el seno de un ángulo es el cociente entre el cateto opuesto y la hipotenusa. \n\nValores importantes: sin(0°)=0, sin(30°)=0.5, sin(45°)=√2/2, sin(60°)=√3/2, sin(90°)=1"
+    },
+    {
+      "pregunta": "derivada de x al cuadrado",
+      "respuesta": "La derivada de x² es 2x. \n\nNotación: d/dx (x²) = 2x \n\nLa derivada representa la tasa de cambio instantánea. \n\nRegla de potencia: d/dx (xⁿ) = n × xⁿ⁻¹ \n\nEjemplo: Si f(x) = x², entonces f'(x) = 2x¹ = 2x"
+    },
+    {
+      "pregunta": "integral de x",
+      "respuesta": "La integral de x es (1/2)x² + C \n\nNotación: ∫x dx = (1/2)x² + C \n\nDonde C es la constante de integración. \n\nLa integración es la operación inversa de la derivación. \n\nRegla de potencia para integrales: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C para n ≠ -1"
+    },
+    {
+      "pregunta": "factorial de 5",
+      "respuesta": "El factorial de 5 es 120. \n\nNotación: 5! = 5 × 4 × 3 × 2 × 1 = 120 \n\nEl factorial de un número n es el producto de todos los números enteros positivos desde 1 hasta n. \n\nPor definición: 0! = 1 \n\nAplicaciones: combinatoria, probabilidad, series matemáticas."
+    },
+    {
+      "pregunta": "numero aureo",
+      "respuesta": "El número áureo (φ) es aproximadamente 1.6180339887... \n\nEcuación: φ = (1 + √5)/2 ≈ 1.618 \n\nPropiedad única: φ = 1 + 1/φ \n\nEl número áureo aparece en arte, arquitectura, naturaleza y tiene propiedades matemáticas fascinantes. \n\nRelación con la sucesión de Fibonacci: lim(n→∞) Fₙ₊₁/Fₙ = φ"
+    },
+    {
+      "pregunta": "matriz identidad 3x3",
+      "respuesta": "La matriz identidad 3×3 es: \n\n[1 0 0]\n[0 1 0] \n[0 0 1] \n\nNotación: I₃ \n\nPropiedad: Para cualquier matriz A₃ₓ₃, A × I₃ = I₃ × A = A \n\nLa matriz identidad es el elemento neutro para la multiplicación de matrices."
+    },
+    {
+      "pregunta": "binomio al cuadrado",
+      "respuesta": "El cuadrado de un binomio (a + b)² = a² + 2ab + b² \n\nDesarrollo: (a + b)² = (a + b)(a + b) = a² + ab + ba + b² = a² + 2ab + b² \n\nEjemplo: (x + 3)² = x² + 2(x)(3) + 3² = x² + 6x + 9 \n\nTambién: (a - b)² = a² - 2ab + b²"
+    },
+    {
+      "pregunta": "leyes de los exponentes",
+      "respuesta": "Leyes principales de los exponentes:\n\n1. aᵐ × aⁿ = aᵐ⁺ⁿ \n2. aᵐ ÷ aⁿ = aᵐ⁻ⁿ \n3. (aᵐ)ⁿ = aᵐⁿ \n4. (ab)ⁿ = aⁿbⁿ \n5. (a/b)ⁿ = aⁿ/bⁿ \n6. a⁰ = 1 (para a ≠ 0) \n7. a⁻ⁿ = 1/aⁿ \n8. a¹ᐟⁿ = ⁿ√a \n\nEstas leyes permiten simplificar expresiones exponenciales."
+    },
+    {
+      "pregunta": "suma de angulos internos triangulo",
+      "respuesta": "La suma de los ángulos internos de cualquier triángulo es 180°. \n\nEcuación: α + β + γ = 180° \n\nDonde α, β, γ son los tres ángulos internos. \n\nEjemplo: En un triángulo con ángulos 60°, 70° y 50°: 60 + 70 + 50 = 180° \n\nEsta propiedad es fundamental en geometría euclidiana."
+    }
+  ]

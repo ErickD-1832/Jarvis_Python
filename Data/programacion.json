@@ -1,0 +1,453 @@
+[
+  {
+    "pregunta": "que es la programacion",
+    "respuesta": "La programación es el proceso de escribir y organizar un conjunto de instrucciones (código) en un lenguaje de programación específico para que una computadora realice una tarea determinada o resuelva un problema. Se utiliza para crear software, aplicaciones y sistemas, y es fundamental para dar vida a la tecnología digita"
+  },
+  {
+    "pregunta": "programa un hola mundo",
+    "respuesta": "En C# puedes crear un programa Hola Mundo así: using System; class Program { static void Main() { Console.WriteLine(\"Hola Mundo\"); } }"
+  },
+  {
+    "pregunta": "codigo en c para sumar",
+    "respuesta": "Para sumar dos números en C#: int a = 5; int b = 3; int suma = a + b; Console.WriteLine(\"La suma es: \" + suma);"
+  },
+  {
+    "pregunta": "como declarar una variable",
+    "respuesta": "En C# se declaran variables especificando el tipo primero: int edad = 25; string nombre = \"Carlos\"; double precio = 19.99; bool esValido = true;"
+  },
+  {
+    "pregunta": "que es una clase",
+    "respuesta": "Una clase es una plantilla para crear objetos que define propiedades, métodos, eventos y campos, agrupando funcionalidad relacionada."
+  },
+  {
+    "pregunta": "ejemplo de clase",
+    "respuesta": "Ejemplo de clase en C#: public class Persona { public string Nombre { get; set; } public int Edad { get; set; } public void Saludar() { Console.WriteLine(\"Hola soy \" + Nombre); } }"
+  },
+  {
+    "pregunta": "que es un objeto",
+    "respuesta": "Un objeto es una instancia de una clase que contiene datos y comportamientos definidos por su clase, se crea con new."
+  },
+  {
+    "pregunta": "que es herencia",
+    "respuesta": "La herencia permite que una clase derivada herede miembros de una clase base, facilitando la reutilización de código y creando relaciones entre clases."
+  },
+  {
+    "pregunta": "que es polimorfismo",
+    "respuesta": "El polimorfismo permite que objetos de diferentes clases respondan al mismo método de manera diferente según su implementación específica."
+  },
+  {
+    "pregunta": "que es encapsulamiento",
+    "respuesta": "Es el principio de ocultar los detalles internos de un objeto y exponer solo lo necesario mediante modificadores de acceso como public, private, protected."
+  },
+  {
+    "pregunta": "ejemplo de if",
+    "respuesta": "Ejemplo de if en C#: int x = 10; if (x > 0) { Console.WriteLine(\"Positivo\"); } else if (x < 0) { Console.WriteLine(\"Negativo\"); } else { Console.WriteLine(\"Cero\"); }"
+  },
+  {
+    "pregunta": "abstract",
+    "respuesta": "abstract se usa para definir clases o métodos que deben implementarse en clases derivadas, no se pueden instanciar clases abstractas directamente."
+  },
+  {
+    "pregunta": "as",
+    "respuesta": "as realiza conversiones entre tipos compatibles o devuelve null si no es posible, es más seguro que casting explícito."
+  },
+  {
+    "pregunta": "base",
+    "respuesta": "base se usa para acceder a miembros de la clase padre desde una clase derivada, comúnmente en constructores o para llamar métodos sobreescritos."
+  },
+  {
+    "pregunta": "bool",
+    "respuesta": "bool es un tipo de datos que representa valores booleanos true o false, esencial para condiciones y operaciones lógicas."
+  },
+  {
+    "pregunta": "break",
+    "respuesta": "break finaliza un bucle for, while, do o un switch, transfiriendo el control a la siguiente instrucción después del bloque."
+  },
+  {
+    "pregunta": "byte",
+    "respuesta": "byte es un tipo de dato entero sin signo de 8 bits con valores de 0 a 255, ideal para datos binarios y ahorro de memoria."
+  },
+  {
+    "pregunta": "case",
+    "respuesta": "case define una rama dentro de una instrucción switch que se ejecuta cuando el valor coincide con la expresión del switch."
+  },
+  {
+    "pregunta": "catch",
+    "respuesta": "catch captura excepciones en un bloque try, permitiendo manejar errores de manera controlada y evitar que el programa termine inesperadamente."
+  },
+  {
+    "pregunta": "char",
+    "respuesta": "char es un tipo de dato que almacena un carácter Unicode de 16 bits, representando letras, dígitos o símbolos."
+  },
+  {
+    "pregunta": "class",
+    "respuesta": "class define una clase en C# que actúa como blueprint para crear objetos con propiedades, métodos y eventos."
+  },
+  {
+    "pregunta": "const",
+    "respuesta": "const define una constante en tiempo de compilación cuyo valor no puede cambiar durante la ejecución del programa."
+  },
+  {
+    "pregunta": "continue",
+    "respuesta": "continue salta a la siguiente iteración de un bucle, omitiendo el código restante en la iteración actual pero manteniendo el bucle activo."
+  },
+  {
+    "pregunta": "decimal",
+    "respuesta": "decimal es un tipo de datos de 128 bits para cálculos financieros y de alta precisión que evita errores de redondeo en operaciones monetarias."
+  },
+  {
+    "pregunta": "default",
+    "respuesta": "default define el valor predeterminado de un tipo o caso en un switch que se ejecuta cuando no hay coincidencia con otros casos."
+  },
+  {
+    "pregunta": "delegate",
+    "respuesta": "delegate es un tipo que referencia a métodos, permitiendo pasar métodos como parámetros y facilitando la implementación de eventos y callbacks."
+  },
+  {
+    "pregunta": "do",
+    "respuesta": "do define un bucle que se ejecuta al menos una vez antes de comprobar la condición, garantizando una ejecución mínima del bloque de código."
+  },
+  {
+    "pregunta": "double",
+    "respuesta": "double es un tipo de datos de punto flotante de 64 bits para números con decimales, con mayor rango que float pero menos precisión que decimal."
+  },
+  {
+    "pregunta": "else",
+    "respuesta": "else define la rama alternativa de una condición if, ejecutando código cuando la condición del if es falsa."
+  },
+  {
+    "pregunta": "enum",
+    "respuesta": "enum define un conjunto de constantes con nombre, mejorando la legibilidad del código y evitando el uso de números mágicos."
+  },
+  {
+    "pregunta": "event",
+    "respuesta": "event se usa para declarar un evento basado en un delegado, permitiendo notificaciones entre componentes de una aplicación."
+  },
+  {
+    "pregunta": "explicit",
+    "respuesta": "explicit define una conversión de tipo que debe hacerse manualmente con casting explícito, para conversiones que podrían perder información."
+  },
+  {
+    "pregunta": "extern",
+    "respuesta": "extern declara métodos implementados externamente, normalmente en DLLs nativas, permitiendo interoperabilidad con código no administrado."
+  },
+  {
+    "pregunta": "false",
+    "respuesta": "false es un valor booleano literal que representa la negación o condición no cumplida en operaciones lógicas y condicionales."
+  },
+  {
+    "pregunta": "finally",
+    "respuesta": "finally se ejecuta después de un try-catch, ocurra o no excepción, garantizando la liberación de recursos como cerrar archivos o conexiones."
+  },
+  {
+    "pregunta": "fixed",
+    "respuesta": "fixed fija una variable en memoria para evitar que el recolector de basura la mueva, esencial cuando se trabaja con punteros en código unsafe."
+  },
+  {
+    "pregunta": "float",
+    "respuesta": "float es un tipo de datos de punto flotante de 32 bits para números con decimales, con menos precisión que double pero más eficiente en memoria."
+  },
+  {
+    "pregunta": "for",
+    "respuesta": "for define un bucle con inicialización, condición y actualización, ideal cuando se conoce el número exacto de iteraciones necesarias."
+  },
+  {
+    "pregunta": "foreach",
+    "respuesta": "foreach itera sobre elementos de una colección de manera más segura y legible que for tradicional, sin necesidad de contadores manuales."
+  },
+  {
+    "pregunta": "goto",
+    "respuesta": "goto transfiere el control a otra parte del código usando una etiqueta, generalmente no recomendado porque puede hacer el código difícil de seguir."
+  },
+  {
+    "pregunta": "if",
+    "respuesta": "if evalúa una condición booleana y ejecuta código si es verdadera, es la estructura condicional fundamental en programación."
+  },
+  {
+    "pregunta": "implicit",
+    "respuesta": "implicit define conversiones de tipo automáticas que el compilador aplica cuando no hay pérdida de información, garantizando seguridad."
+  },
+  {
+    "pregunta": "in",
+    "respuesta": "in se usa en parámetros de método de solo entrada o en foreach, indicando que el parámetro se pasa por referencia pero no puede modificarse."
+  },
+  {
+    "pregunta": "int",
+    "respuesta": "int es un tipo de dato entero de 32 bits con signo, el más común para números enteros en aplicaciones .NET."
+  },
+  {
+    "pregunta": "interface",
+    "respuesta": "interface define un contrato que las clases deben implementar, especificando métodos, propiedades, eventos sin implementación concreta."
+  },
+  {
+    "pregunta": "internal",
+    "respuesta": "internal significa que un miembro solo es accesible dentro del mismo ensamblado, útil para encapsulación a nivel de assembly."
+  },
+  {
+    "pregunta": "is",
+    "respuesta": "is comprueba si un objeto es de un tipo determinado, devolviendo true o false, útil para verificar tipos antes de realizar conversiones."
+  },
+  {
+    "pregunta": "lock",
+    "respuesta": "lock asegura que un bloque de código se ejecute por un solo hilo a la vez, previniendo condiciones de carrera en aplicaciones multihilo."
+  },
+  {
+    "pregunta": "long",
+    "respuesta": "long es un tipo de dato entero de 64 bits con signo para números muy grandes que exceden el rango de int."
+  },
+  {
+    "pregunta": "namespace",
+    "respuesta": "namespace organiza clases y otros tipos en espacios de nombres, evitando conflictos de nombres y mejorando la organización del código."
+  },
+  {
+    "pregunta": "new",
+    "respuesta": "new crea instancias de objetos o esconde miembros heredados, también se usa en genéricos para restricciones de constructor."
+  },
+  {
+    "pregunta": "null",
+    "respuesta": "null representa la ausencia de un valor o referencia no inicializada, en C# 8 y superiores se puede usar nullables para mejor control."
+  },
+  {
+    "pregunta": "object",
+    "respuesta": "object es la clase base de todos los tipos en C#, permitiendo almacenar cualquier tipo de dato pero requiriendo casting para uso específico."
+  },
+  {
+    "pregunta": "operator",
+    "respuesta": "operator define operadores sobrecargados para tipos personalizados, permitiendo que operaciones como + - * funcionen con clases definidas por el usuario."
+  },
+  {
+    "pregunta": "out",
+    "respuesta": "out indica que un parámetro se pasa como salida de un método, debe asignarse dentro del método antes de que este finalice."
+  },
+  {
+    "pregunta": "override",
+    "respuesta": "override redefine un método heredado en una clase derivada, proporcionando una implementación específica para ese método virtual o abstract."
+  },
+  {
+    "pregunta": "params",
+    "respuesta": "params permite pasar un número variable de argumentos a un método, simplificando llamadas a métodos con parámetros opcionales."
+  },
+  {
+    "pregunta": "private",
+    "respuesta": "private significa que un miembro es accesible solo dentro de la misma clase, proporcionando el máximo nivel de encapsulación."
+  },
+  {
+    "pregunta": "protected",
+    "respuesta": "protected significa que un miembro es accesible dentro de la misma clase y derivadas, permitiendo herencia controlada."
+  },
+  {
+    "pregunta": "public",
+    "respuesta": "public significa que un miembro es accesible desde cualquier parte del programa, proporcionando la máxima visibilidad."
+  },
+  {
+    "pregunta": "readonly",
+    "respuesta": "readonly define un campo que solo puede asignarse en la declaración o en el constructor, manteniendo inmutabilidad después de la inicialización."
+  },
+  {
+    "pregunta": "ref",
+    "respuesta": "ref indica que un argumento se pasa por referencia, permitiendo que el método modifique el valor de la variable original."
+  },
+  {
+    "pregunta": "return",
+    "respuesta": "return devuelve un valor desde un método y transfiere el control de vuelta al llamador, también puede terminar la ejecución del método sin valor."
+  },
+  {
+    "pregunta": "sbyte",
+    "respuesta": "sbyte es un tipo de dato entero de 8 bits con signo con valores de -128 a 127, para casos donde se necesita ahorrar memoria con números pequeños."
+  },
+  {
+    "pregunta": "sealed",
+    "respuesta": "sealed evita que una clase sea heredada o que un método sea sobreescrito en clases derivadas, mejorando el control de la herencia."
+  },
+  {
+    "pregunta": "short",
+    "respuesta": "short es un tipo de dato entero de 16 bits con signo con valores de -32768 a 32767, para números enteros de tamaño moderado."
+  },
+  {
+    "pregunta": "sizeof",
+    "respuesta": "sizeof devuelve el tamaño en bytes de un tipo de dato, útil para operaciones de bajo nivel y manipulación de memoria."
+  },
+  {
+    "pregunta": "stackalloc",
+    "respuesta": "stackalloc asigna memoria en la pila para un array temporal, mejorando el rendimiento en escenarios críticos pero requiere código unsafe."
+  },
+  {
+    "pregunta": "static",
+    "respuesta": "static define miembros o clases que pertenecen al tipo no a instancias, compartiendo el mismo valor entre todas las instancias de la clase."
+  },
+  {
+    "pregunta": "string",
+    "respuesta": "string representa una secuencia de caracteres Unicode, siendo inmutable, lo que significa que cada modificación crea una nueva cadena."
+  },
+  {
+    "pregunta": "struct",
+    "respuesta": "struct define un tipo de valor compuesto por campos y métodos, almacenado en la pila, generalmente usado para pequeños objetos inmutables."
+  },
+  {
+    "pregunta": "switch",
+    "respuesta": "switch selecciona entre múltiples ramas de ejecución basándose en el valor de una expresión, más legible que múltiples if else anidados."
+  },
+  {
+    "pregunta": "this",
+    "respuesta": "this referencia a la instancia actual de una clase, usado para acceder a miembros de instancia y distinguir entre parámetros y campos con el mismo nombre."
+  },
+  {
+    "pregunta": "throw",
+    "respuesta": "throw lanza una excepción indicando que ocurrió un error o condición excepcional que debe ser manejada por el llamador."
+  },
+  {
+    "pregunta": "true",
+    "respuesta": "true es un valor booleano literal que representa la afirmación o condición cumplida en operaciones lógicas y condicionales."
+  },
+  {
+    "pregunta": "try",
+    "respuesta": "try define un bloque de código que puede generar excepciones, permitiendo capturarlas y manejarlas de manera controlada en bloques catch."
+  },
+  {
+    "pregunta": "typeof",
+    "respuesta": "typeof obtiene el objeto System.Type de un tipo, útil para reflexión y obtener información sobre tipos en tiempo de ejecución."
+  },
+  {
+    "pregunta": "uint",
+    "respuesta": "uint es un entero sin signo de 32 bits con valores de 0 a 4294967295, para números positivos grandes que no necesitan signo."
+  },
+  {
+    "pregunta": "ulong",
+    "respuesta": "ulong es un entero sin signo de 64 bits con valores de 0 a 18446744073709551615, para números positivos extremadamente grandes."
+  },
+  {
+    "pregunta": "unchecked",
+    "respuesta": "unchecked deshabilita la comprobación de desbordamiento aritmético, permitiendo que las operaciones continúen incluso cuando hay overflow."
+  },
+  {
+    "pregunta": "unsafe",
+    "respuesta": "unsafe permite usar punteros en C# para operaciones de bajo nivel y manipulación directa de memoria, requiriendo habilitar en configuración del proyecto."
+  },
+  {
+    "pregunta": "ushort",
+    "respuesta": "ushort es un entero sin signo de 16 bits con valores de 0 to 65535, para números positivos de tamaño moderado sin signo."
+  },
+  {
+    "pregunta": "using",
+    "respuesta": "using importa espacios de nombres o define bloques de eliminación de recursos, garantizando que los objetos IDisposable se liberen correctamente."
+  },
+  {
+    "pregunta": "virtual",
+    "respuesta": "virtual permite que un método sea sobreescrito en clases derivadas, estableciendo el fundamento para el polimorfismo en la herencia."
+  },
+  {
+    "pregunta": "void",
+    "respuesta": "void indica que un método no devuelve ningún valor, usado en métodos que realizan acciones pero no producen un resultado retornable."
+  },
+  {
+    "pregunta": "volatile",
+    "respuesta": "volatile indica que un campo puede ser modificado por múltiples hilos, previniendo optimizaciones del compilador que podrían afectar la concurrencia."
+  },
+  {
+    "pregunta": "while",
+    "respuesta": "while define un bucle que se ejecuta mientras se cumpla una condición, evaluando la condición antes de cada iteración."
+  },
+  {
+    "pregunta": "que es un array",
+    "respuesta": "Un array es una estructura de datos que almacena una colección de elementos del mismo tipo en posiciones contiguas de memoria, accesibles por índice."
+  },
+  {
+    "pregunta": "como usar listas en c",
+    "respuesta": "Para usar listas en C#: using System.Collections.Generic; List<int> numeros = new List<int>(); numeros.Add(1); numeros.Add(2); foreach (int n in numeros) { Console.WriteLine(n); }"
+  },
+  {
+    "pregunta": "que es linq",
+    "respuesta": "LINQ (Language Integrated Query) es una característica de C# que permite consultar datos de diferentes fuentes como colecciones, bases de datos, XML con sintaxis similar a SQL."
+  },
+  {
+    "pregunta": "ejemplo de linq",
+    "respuesta": "Ejemplo de LINQ en C#: var mayores = from p in personas where p.Edad > 18 select p.Nombre; o con métodos: var mayores = personas.Where(p => p.Edad > 18).Select(p => p.Nombre);"
+  },
+  {
+    "pregunta": "que es un delegado",
+    "respuesta": "Un delegado es un tipo que representa referencias a métodos con parámetros y tipo de retorno específicos, permitiendo tratar métodos como entidades que se pueden asignar y pasar."
+  },
+  {
+    "pregunta": "que es async await",
+    "respuesta": "async y await son palabras clave para programación asíncrona en C#, permitiendo escribir código no bloqueante que mejora la capacidad de respuesta de las aplicaciones."
+  },
+  {
+    "pregunta": "ejemplo de async await",
+    "respuesta": "Ejemplo de async await: public async Task<string> DescargarContenidoAsync() { using HttpClient client = new HttpClient(); return await client.GetStringAsync(\"https://ejemplo.com\"); }"
+  },
+  {
+    "pregunta": "que es entity framework",
+    "respuesta": "Entity Framework es un ORM (Object Relational Mapping) de Microsoft que permite trabajar con bases de datos usando objetos .NET, eliminando gran parte del código de acceso a datos."
+  },
+  {
+    "pregunta": "que es aspnet core",
+    "respuesta": "ASP.NET Core es un framework open source multiplataforma para construir aplicaciones web modernas, APIs y microservicios, desarrollado por Microsoft."
+  },
+  {
+    "pregunta": "que es mvc",
+    "respuesta": "MVC (Model View Controller) es un patrón de diseño arquitectónico que separa una aplicación en tres componentes principales: modelo, vista y controlador."
+  },
+  {
+    "pregunta": "que es api rest",
+    "respuesta": "Una API REST es una interfaz que sigue los principios REST (Representational State Transfer), permitiendo comunicación entre sistemas usando HTTP con métodos GET, POST, PUT, DELETE."
+  },
+  {
+    "pregunta": "como crear una api en c",
+    "respuesta": "Para crear una API en C# con ASP.NET Core: crear proyecto Web API, definir controladores con [ApiController], usar atributos [HttpGet], [HttpPost] y configurar rutas."
+  },
+  {
+    "pregunta": "que es dependency injection",
+    "respuesta": "Dependency Injection es un patrón de diseño que permite inyectar dependencias en una clase en lugar de crearlas internamente, promoviendo código desacoplado y testeable."
+  },
+  {
+    "pregunta": "que son los tests unitarios",
+    "respuesta": "Los tests unitarios son pruebas automáticas que verifican el comportamiento de unidades individuales de código, como métodos o clases, asegurando que funcionen correctamente."
+  },
+  {
+    "pregunta": "como hacer testing en c",
+    "respuesta": "Para hacer testing en C#, usar frameworks como xUnit, NUnit o MSTest, crear proyectos de test y escribir métodos con [Fact] o [Test] que verifiquen el comportamiento del código."
+  },
+  {
+    "pregunta": "que es git",
+    "respuesta": "Git es un sistema de control de versiones distribuido que permite gestionar cambios en el código, colaborar con otros desarrolladores y mantener historial de modificaciones."
+  },
+  {
+    "pregunta": "que es github",
+    "respuesta": "GitHub es una plataforma de alojamiento de código que usa Git, proporcionando herramientas para colaboración, revisión de código y gestión de proyectos software."
+  },
+  {
+    "pregunta": "que es docker",
+    "respuesta": "Docker es una plataforma que permite crear, desplegar y ejecutar aplicaciones en contenedores, proporcionando entornos consistentes y aislados para el software."
+  },
+  {
+    "pregunta": "que es kubernetes",
+    "respuesta": "Kubernetes es un sistema de orquestación de contenedores que automatiza el despliegue, escalamiento y gestión de aplicaciones empaquetadas en contenedores."
+  },
+  {
+    "pregunta": "que es la nube",
+    "respuesta": "La nube (cloud computing) es la entrega de servicios informáticos a través de Internet, incluyendo servidores, almacenamiento, bases de datos, redes y software bajo demanda."
+  },
+  {
+    "pregunta": "que es azure",
+    "respuesta": "Azure es la plataforma de computación en la nube de Microsoft que ofrece más de 200 servicios cloud para construir, ejecutar y gestionar aplicaciones en múltiples nubes."
+  },
+  {
+    "pregunta": "que es aws",
+    "respuesta": "AWS (Amazon Web Services) es la plataforma de cloud computing más amplia y adoptada del mundo, ofreciendo más de 200 servicios completos desde centros de datos a nivel global."
+  },
+  {
+    "pregunta": "que es devops",
+    "respuesta": "DevOps es una cultura y conjunto de prácticas que combina desarrollo de software y operaciones de TI, acortando el ciclo de vida del desarrollo y proporcionando entrega continua."
+  },
+  {
+    "pregunta": "que es agile",
+    "respuesta": "Agile es un enfoque de desarrollo de software iterativo e incremental que promueve la flexibilidad, colaboración y entrega temprana de valor al cliente."
+  },
+  {
+    "pregunta": "que es scrum",
+    "respuesta": "Scrum es un marco de trabajo agile para gestión de proyectos que se caracteriza por iteraciones cortas llamadas sprints y roles definidos como Scrum Master y Product Owner."
+  }
+
+
+]
+
